@@ -28,7 +28,12 @@ class _MyAppState extends State<MyApp> {
           title: Text('Ask me Anything', ),
           backgroundColor: Colors.blue.shade700,
         ),
-
+        body: Column(
+          children: [
+            Expanded(
+                child: null,
+          ],
+        ),
       ),
     );
   }
