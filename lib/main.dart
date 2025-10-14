@@ -21,7 +21,15 @@ class _MyAppState extends State<MyApp> {
 
     return MaterialApp(
       debugShowCheckedModeBanner: false,
-      home: null,
+      home: Scaffold(
+        backgroundColor: Colors.blue,
+        appBar: AppBar(
+          centerTitle: true,
+          title: Text('Ask me Anything', ),
+          backgroundColor: Colors.blue.shade700,
+        ),
+
+      ),
     );
   }
 }
